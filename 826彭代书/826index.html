@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <!-- 引入 FontAwesome 图标库 (用于社交图标) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS 样式 - UI设计部分 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* 渐变背景，显得更高级 */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            margin: 0 auto 20px;
+            display: block;
+            background-color: #eee; /* 图片未加载时的底色 */
+        }
+
+        h1 {
+            color: #333;
+            font-size: 26px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        .bio {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #f0f2f5;
+            color: #555;
+            text-decoration: none;
+            font-size: 22px;
+            transition: all 0.3s ease;
+        }
+
+        .social-btn:hover {
+            background: #667eea;
+            color: #fff;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- 头像 (建议替换成您自己的图片链接) -->
+        < img src="https://via.placeholder.com/150" alt="头像" class="avatar">
+        
+        <!-- 个人信息 -->
+        <h1>张三</h1>
+        <div class="subtitle">全栈开发工程师 / 学生</div>
+        
+        <div class="bio">
+            <p>👋 你好！我是张三，一名热爱编程的大学生。</p >
+            <p>📍 坐标：中国 · 北京</p >
+            <p>🚀 技能：HTML, CSS, JavaScript, Python</p >
+        </div>
+
+        <!-- 社交链接 -->
+        <div class="social-links">
+            <a href=" " class="social-btn" title="GitHub"><i class="fab fa-github"></i></a >
+            <a href="#" class="social-btn" title="微信"><i class="fab fa-weixin"></i></a >
+            <a href="#" class="social-btn" title="邮箱"><i class="fas fa-envelope"></i></a >
+            <a href="#" class="social-btn" title="CSDN"><i class="fas fa-blog"></i></a >
+        </div>
+    </div>
+
+</body>
+</html>
